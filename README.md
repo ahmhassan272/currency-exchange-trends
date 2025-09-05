@@ -43,4 +43,4 @@ This project is lightweight and requires only Python packages (no BI tools).
 - Build a **simple alerts** system with n8n (notify when MA crossovers occur).
 - Extend to other pairs (EUR/EGP, SAR/EGP, AED/KWD).
 
-**Author:** Your Name • **License:** MIT
+**Author:** Ahmed Hassan
